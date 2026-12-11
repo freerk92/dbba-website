@@ -8,6 +8,13 @@ const BLOODSTORM = ["Bloodstorm NL", "http://www.bloodstormevents.nl/"];
 const NAF = id => ["NAF tournament page", "https://member.thenaf.net/index.php?module=NAF&type=tournaments&func=view&id=" + id];
 
 const TOURNAMENTS = [
+  { name: "ABBA Sevens Series 2027 #3", type: "Blood Bowl Sevens", date: "2027-10-08", where: "Amsterdam",
+    info: "Dutch Super Sevens qualifier. Hosted by the Amsterdam Blood Bowl Association.", links: [ABBA] },
+  { name: "ABBA Sevens Series 2027 #2", type: "Blood Bowl Sevens", date: "2027-07-04", where: "Amsterdam",
+    info: "Dutch Super Sevens qualifier. Hosted by the Amsterdam Blood Bowl Association.", links: [ABBA] },
+  { name: "ABBA Sevens Series 2027 #1", type: "Blood Bowl Sevens", date: "2027-01-31", where: "Arcane Forge, Amsterdam",
+    info: "Dutch Super Sevens qualifier. Hosted by the Amsterdam Blood Bowl Association.",
+    links: [["Arcane Forge (ABBA)", "https://arcaneforge.nl/pages/abba-blood-bowl-7s-4"]] },
   { name: "LBBL: Sunshine Smashers Tournament V", type: "Blood Bowl Sevens", date: "2027-06-06", where: "Leiden",
     info: "Annual Blood Bowl Sevens summer tournament by the Leiden Blood Bowl League.", links: [LBBL_SUMMER] },
   { name: "Madhobbit Massacre Sevens", type: "Blood Bowl Sevens", date: "2027-05-16", where: "Amersfoort",
@@ -17,7 +24,7 @@ const TOURNAMENTS = [
   { name: "SilverBowl III", type: "Blood Bowl", date: "2027-04-17", where: "Huissen",
     info: "", naf: "approved", links: [NAF(12424)] },
   { name: "Dutch Open 2027", type: "Blood Bowl", major: true, date: "2027-02-13", dateEnd: "2027-02-14", where: "Hoofddorp",
-    info: "Both the Dutch championship and an open tournament.", naf: "approved", links: [NAF(12308), ["Dutch Open", "https://sites.google.com/view/dutchopen"]] },
+    info: "Both the Dutch championship and an open tournament.", naf: "approved", links: [NAF(12308), ["Tickets", "https://www.thresholdtactics.com/products/the-gauntlet-blood-bowl-hosted-by-dutch-open"]] },
   { name: "Keistad Cup IX", type: "Blood Bowl", date: "2027-01-02", where: "Amersfoort",
     info: "", naf: "approved", links: [NAF(12326)] },
   { name: "Blitzers of the North 4: Pitches Be Crazy", type: "Blood Bowl Sevens", date: "2026-12-20", where: "Leeuwarden",
